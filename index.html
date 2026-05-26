@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2 Años — Camilo & Mayerlis</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div id="app">
+    <!-- LOCK SCREEN -->
+    <section id="lock-screen">
+      <div class="lock-bg"></div>
+      <div class="lock-container">
+        <div class="lock-heart">&#x1F5A4;</div>
+        <h2 class="lock-title hidden-title">2 Años</h2>
+        <p class="lock-subtitle hidden-subtitle">Camilo &#x2764; Mayerlis</p>
+        <div class="lock-code">
+          <div class="code-dots" id="code-dots">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <div class="code-hint">Ingresa la fecha (DDMMAA)</div>
+          <div class="error-msg" id="error-msg"></div>
+        </div>
+        <div class="numpad" id="numpad">
+          <button class="numpad-btn" data-value="1">1</button>
+          <button class="numpad-btn" data-value="2">2</button>
+          <button class="numpad-btn" data-value="3">3</button>
+          <button class="numpad-btn" data-value="4">4</button>
+          <button class="numpad-btn" data-value="5">5</button>
+          <button class="numpad-btn" data-value="6">6</button>
+          <button class="numpad-btn" data-value="7">7</button>
+          <button class="numpad-btn" data-value="8">8</button>
+          <button class="numpad-btn" data-value="9">9</button>
+          <button class="numpad-btn numpad-clear" data-value="clear">C</button>
+          <button class="numpad-btn" data-value="0">0</button>
+          <button class="numpad-btn numpad-back" data-value="back">&larr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- HERO -->
+    <section id="hero">
+      <canvas id="galaxy-canvas"></canvas>
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <button class="music-btn" id="music-btn" aria-label="Reproducir música">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M9 18V5l12-2v13"/>
+            <circle cx="6" cy="18" r="3"/>
+            <circle cx="18" cy="16" r="3"/>
+          </svg>
+        </button>
+        <div class="hero-text">
+          <h1 class="hero-title"><span class="hero-line1">Te amo,</span><br><span class="hero-line2">día tras día</span></h1>
+          <p class="hero-subtitle">Camilo <span class="heart-divider">&middot;</span> Mayerlis <span class="heart-divider">&middot;</span> 2 Años</p>
+        </div>
+        <div class="scroll-indicator">
+          <span class="scroll-text">Descubre nuestra historia</span>
+          <div class="scroll-arrow"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIMELINE -->
+    <section id="timeline">
+      <div class="section-header">
+        <span class="section-number">01</span>
+        <h2 class="section-title">Nuestra Historia</h2>
+        <p class="section-desc">Dos años de momentos que construyeron nuestro amor</p>
+      </div>
+      <div class="timeline-track">
+        <div class="timeline-line"></div>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/02.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>El primer encuentro</h3>
+              <p>Jamás pensé que, desde esa primera vez que te vi, te convertirías en una de las personas más importantes para mí. Fue algo inesperado, porque en ese momento no imaginaba todo lo que iba a pasar después. Sin embargo, sí pude notar tu bonita presencia, tu forma de ser y esa buena vibra que transmitías sin esfuerzo. Desde el inicio hubo algo en ti que me hizo sentir cómodo, tranquilo y con ganas de seguir conociéndote.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/03.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>El comienzo</h3>
+              <p>Tal vez así lo quiso el destino. A veces creo en él y a veces no, pero sea como sea, doy gracias a Dios por la coincidencia de empezar a hablar contigo. Poco a poco las conversaciones se fueron volviendo parte de mis días y, sin darme cuenta, comenzaste a ocupar un lugar importante en mi vida. Todo se fue dando de una manera muy natural, sin forzar nada, y creo que eso hizo que todo fuera aún más bonito.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/04.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>El proceso</h3>
+              <p>Al principio no dimensionaba lo que estaba pasando. El tiempo fue avanzando y cada vez te sentía más cerca de mi cariño, y creo que yo también del tuyo. Cada conversación, cada salida, cada momento compartido iba construyendo algo especial entre nosotros. Sin darnos cuenta, nos acostumbramos a estar presentes el uno para el otro, y ahí fue cuando entendí que ya no eras alguien cualquiera para mí.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/05.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>Tu familia</h3>
+              <p>Esa integración que se fue dando con el tiempo reforzó mucho más nuestro cariño y amor, que ya se estaba formando desde antes. Sentirme bien recibido, compartir momentos y ver cómo todo iba fluyendo hizo que mi cariño hacia ti creciera aún más. También podía notar más claramente tu querer hacia mí, y eso me hacía sentir feliz y seguro de todo lo que estábamos construyendo juntos.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/06.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>Más cariño</h3>
+              <p>La demostración ya comenzaba a notarse en muchas cosas: en la atención, en los detalles, en el tiempo y en la forma en que nos tratábamos. Todo hablaba por sí solo. Solo era cuestión de tiempo para que yo actuara y te hiciera oficialmente mi novia, porque en mi corazón ya tenía claro lo mucho que significabas para mí.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2024">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/07.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>El día llegó</h3>
+              <p>Lo pensé&hellip; aunque no demasiado, porque realmente ya estaba seguro de lo que quería. Decidí dar el paso, un paso muy feliz del cual no me arrepiento en absoluto. Desde ese momento supe que estaba viviendo algo bonito y sincero. Pase lo que pase, siempre voy a agradecer cada recuerdo, cada experiencia y todo lo que hemos vivido juntos. Y también me emociona pensar en todo lo que todavía nos falta por vivir. La vida fue buena conmigo al poner en mi camino a una mujer tan buena, especial y valiosa como tú.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2025">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/08.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>Aprendizaje</h3>
+              <p>Toda relación tiene momentos buenos y momentos difíciles, pero incluso de las dificultades se aprende. Hemos vivido alegrías, peleas, risas, diferencias y momentos que nos han dejado enseñanzas importantes. Todo eso también hace parte del proceso y nos ayuda a crecer como personas y como pareja. A veces aprendemos de manera seria&hellip; y otras veces entre risas jajaja.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2025">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/08.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>Cambios</h3>
+              <p>Con el tiempo las personas cambian en algunas cosas, porque nadie es exactamente igual siempre. Nosotros también hemos cambiado en ciertos aspectos, pero hay algo que no ha cambiado ni quiero que cambie jamás: el cariño que siento por ti. A pesar de todo, siempre trato de demostrarte lo mucho que te quiero, porque eres una persona muy importante para mí y nunca quiero que dudes de eso.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="timeline-item" data-year="2026">
+          <div class="timeline-marker">
+            <span class="marker-dot"></span>
+          </div>
+          <div class="timeline-card">
+            <div class="timeline-img" style="background-image: url('assets/photos/08.jpeg');"></div>
+            <div class="timeline-body">
+              <h3>Pasado y presente</h3>
+              <p>No sé si desde el principio tenías fe en que esto iba para largo; yo sí lo pensé, la verdad. Siempre sentí que lo nuestro tenía algo especial. Tenemos muchas cosas pendientes, muchísimas diría yo, y sé que quizás estamos un poco atrasados en algunas metas o planes, pero estoy seguro de que poco a poco nos iremos poniendo al día. Lo importante es que seguimos aquí, compartiendo momentos, creciendo juntos y construyendo recuerdos.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CAROUSEL -->
+    <section id="carousel">
+      <div class="section-header">
+        <span class="section-number">02</span>
+        <h2 class="section-title">Nuestros Momentos</h2>
+        <p class="section-desc">Cada foto guarda un recuerdo que vive en mi corazón</p>
+      </div>
+      <div class="carousel-container">
+        <div class="carousel-scene" id="carousel-scene">
+          <div class="carousel-ring" id="carousel-ring">
+          </div>
+        </div>
+        <div class="carousel-nav">
+          <button class="carousel-btn" id="carousel-prev">&larr;</button>
+          <span class="carousel-counter" id="carousel-counter">1 / 8</span>
+          <button class="carousel-btn" id="carousel-next">&rarr;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- REASONS -->
+    <section id="reasons">
+      <div class="section-header">
+        <span class="section-number">03</span>
+        <h2 class="section-title">8 Razones</h2>
+        <p class="section-desc">Por las que te amo, día tras día</p>
+      </div>
+      <div class="reasons-grid">
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">01</span><span class="reason-label">Tu presencia</span></div>
+            <div class="reason-back"><p>Desde la primera vez que te vi, tu presencia lo dijo todo. Esa buena vibra que transmites sin esfuerzo me atrapó desde el inicio.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">02</span><span class="reason-label">La paz que me das</span></div>
+            <div class="reason-back"><p>Salir al mundo es como caminar en medio de una guerra, pero a tu lado todo es más seguro porque encuentro paz.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">03</span><span class="reason-label">Tu familia</span></div>
+            <div class="reason-back"><p>Ver cómo te integraste con los míos y cómo yo con los tuyos me hizo amarte aún más. Somos un solo equipo.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">04</span><span class="reason-label">Tu paciencia</span></div>
+            <div class="reason-back"><p>Gracias por tu paciencia infinita. Por esperarme, entenderme y estar ahí incluso cuando no era fácil.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">05</span><span class="reason-label">Tu sonrisa</span></div>
+            <div class="reason-back"><p>Poderme despertar con tu sonrisa es mi alegría, día tras día. Iluminas hasta mis días más grises.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">06</span><span class="reason-label">Tu cariño sincero</span></div>
+            <div class="reason-back"><p>Lo das todo sin esperar nada a cambio. Tu forma de amar es pura, genuina y me inspira a ser mejor cada día.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">07</span><span class="reason-label">La naturalidad</span></div>
+            <div class="reason-back"><p>Nada fue forzado entre nosotros. Todo fluyó tan natural que supe desde el principio que éramos especiales.</p></div>
+          </div>
+        </div>
+        <div class="reason-card">
+          <div class="reason-inner">
+            <div class="reason-front"><span class="reason-num">08</span><span class="reason-label">Siempre igual</span></div>
+            <div class="reason-back"><p>Que siempre estemos igual, que me ames igual. Pase lo que pase, quiero estar contigo el resto de mi vida.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LETTER -->
+    <section id="letter">
+      <div class="section-header">
+        <span class="section-number">04</span>
+        <h2 class="section-title">Una carta para ti</h2>
+        <p class="section-desc">De mi corazón al tuyo</p>
+      </div>
+      <div class="letter-wrapper">
+        <div class="letter-paper">
+          <div class="letter-header">
+            <span class="letter-date">25 de mayo de 2026</span>
+            <span class="letter-greeting">Mi amor,</span>
+          </div>
+          <div class="letter-body" id="letter-body"></div>
+          <div class="letter-footer" id="letter-footer" style="display:none;">
+            <p class="letter-closing">Con todo mi amor,</p>
+            <p class="letter-signature">Camilo</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL -->
+    <section id="final">
+      <canvas id="confetti-canvas"></canvas>
+      <div class="final-content">
+        <div class="final-heart">
+          <svg viewBox="0 0 100 100" width="120" height="120">
+            <defs>
+              <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#e8a87c"/>
+                <stop offset="100%" stop-color="#d4a5a5"/>
+              </linearGradient>
+            </defs>
+            <path d="M50 88 C20 65 5 50 5 35 C5 20 18 10 30 10 C40 10 45 18 50 25 C55 18 60 10 70 10 C82 10 95 20 95 35 C95 50 80 65 50 88Z" fill="url(#heartGrad)"/>
+          </svg>
+        </div>
+        <h2 class="final-title">Te amo, Mayerlis</h2>
+        <p class="final-subtitle">Gracias por 2 años hermosos</p>
+        <p class="final-phrase">&ldquo;Yo quiero estar contigo el resto de mi vida&rdquo;</p>
+        <div class="countdown-box">
+          <p class="countdown-label">Próximo aniversario</p>
+          <div class="countdown" id="countdown">
+            <div class="countdown-item"><span id="cd-days">00</span><small>días</small></div>
+            <div class="countdown-item"><span id="cd-hours">00</span><small>horas</small></div>
+            <div class="countdown-item"><span id="cd-mins">00</span><small>min</small></div>
+            <div class="countdown-item"><span id="cd-secs">00</span><small>seg</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AUDIO -->
+    <audio id="bg-music" loop preload="none">
+      <source src="assets/music/cancion.mp3" type="audio/mpeg">
+    </audio>
+  </div>
+
+  <div id="youtube-player" style="display:none;"></div>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/galaxy.js"></script>
+  <script src="js/timeline.js"></script>
+  <script src="js/carousel.js"></script>
+  <script src="js/confetti.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
